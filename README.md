@@ -1,16 +1,14 @@
-## Hi there 👋
+# Aymane Amri Amine (AymaneAmri-MD)
 
-<!--
-**AymaneAmri-MD/AymaneAmri-MD** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Clinical Innovation Architect working where medicine meets AI — building intelligent systems for medical imaging, diagnostics, and computational pharmacology.
 
-Here are some ideas to get you started:
+## Focus Areas
+- Medical imaging and diagnostic AI
+- Computational drug design, ligand synthesis (RDKit), and molecular docking (AutoDock Vina)
+- ADMET / toxicity prediction and pharmacokinetics–pharmacodynamics (PK/PD) modeling
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Repositories
+- [drug-design-morphine-atropine](https://github.com) — Drug design pipeline using RDKit ligand synthesis, AutoDock Vina docking, and analog screening applied to morphine and atropine.
+- [admet-tox-prediction](https://github.com) — Computational workflows for ADMET and toxicity prediction.
+- [pharmacokinetics-pharmacodynamics](https://github.com) — Jupyter notebooks exploring PK/PD modeling.
+- [project-23-link](https://github.com) — Research notebook and workflow repository.
